@@ -1,0 +1,13 @@
+JAVA Mobile Application Project
+
+65114540345 นาย ปกป้อง สู่นภา
+
+ชื่อระบบ : NBA TIME
+
+หัวข้อแลปที่นำมาพัฒนาได้แก่ : Lab 9, 10, 11
+
+ฟังก์ชั่นที่ระบบทำได้ : OnclickListener, Intent, RecyclerView, Glide
+
+
+Username : admin
+Password : admin
